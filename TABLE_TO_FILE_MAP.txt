@@ -1,0 +1,188 @@
+TABLE AND FIGURE TO FILE MAP
+Paper: Out-of-Source Generalisation of Arabic Depression Text Classifiers: A Leave-One-Source-Out Evaluation
+
+How to read this map
+  "Result file"  = the file of this package that holds the numbers printed in the table or drawn in the figure.
+  "Script"       = the script that produced the result file (all scripts are in scripts/).
+  "Status" is one of:
+    REPRODUCED      the script was re-run on the released files of this package and gave the released result file exactly (every number identical).
+    RUNS ON RELEASE the script reads only released files and was not re-run here.
+    NEEDS TEXT      the script needs the cleaned texts, which are not released (README.txt, section 4); the result file is the original output.
+    NEEDS RAW RUNS the script needs per-run training outputs that are not released; the result file is the original output.
+    VALUES TYPED    the figure or table was composed by hand from the values of the result file named.
+    NO SOURCE FILE  no result file of this package holds the numbers (listed at the end).
+  Paths are relative to the root of the package. Table numbers are those of the paper (main text Tables 1-3 and Figures 1-3; Supplement Tables S1-S36 and Figures S1-S11).
+
+====================================================================================================
+A. MAIN TEXT
+====================================================================================================
+Table 1  Sources, rows in, kept, positives
+  Result file : results/data_preparation/clean_summary.json (rows in, kept, positives per source), results/data_preparation/split_summary.json (parts)
+  Script      : scripts/data_preparation/build_clean_sources.py, scripts/data_preparation/build_splits_and_cue_lists.py
+  Status      : NEEDS TEXT. Removal counts per rule: results/data_preparation/removal_log.csv (source, row index, reason; 230 rows).
+Table S35  Provenance of the four sources
+  Descriptive table (collection, dialect, labelling, access) taken from the publications and deposits of the sources; no computed number, no file.
+Table 2  Macro-F1 seen/unseen, same-source loss, pooled gap (four model families)
+  Result file : results/registered_run_analyses/same_source_loss_and_pooled_gap.csv (TF-IDF LR and the three encoders; 10,000 resamples, Holm); results/zero_shot_llm/llm_analysis.json (zero-shot language model rows)
+  Script      : scripts/analysis_registered_runs/same_source_loss_and_pooled_gap.py; scripts/analysis_registered_runs/zero_shot_llm_analysis.py
+  Inputs      : results/registered_runs/predictions/ (all 228 files); results/zero_shot_llm/llm_predictions_all_texts.jsonl
+  Status      : table3 script REPRODUCED. llm_analysis.json NEEDS TEXT (the baseline cache used for the paired comparison is built from the cleaned texts).
+Table 3  Change in macro-F1 after removing each word set (unseen, reference, Alhuri; Holm)
+  Result file : results/registered_run_analyses/cue_removal_changes_10000_resamples_holm.csv
+  Script      : scripts/analysis_registered_runs/cue_removal_and_model_comparisons.py (writes this file under the name cue_removal_10000_holm.csv)
+  Status      : REPRODUCED (cue_removal_10000_holm.csv and model_comparisons_10000_unadjusted.csv equal the two released files; 10,000 resamples, about 15 minutes on 2 CPU cores)
+Table S36  Cue-word lists (Supplement, Section S26)
+  Result file : results/cue_word_lists/cue_lists_per_fold.json (50 words per fold; classes clinical, feeling_symptom, dialect_function)
+  Script      : scripts/data_preparation/build_splits_and_cue_lists.py
+  Status      : NEEDS TEXT (the lists are the output of the selection on the training part of each fold).
+
+Figure 1  Study design
+  Script      : scripts/figures/draw_study_design_figure.py (matplotlib; sizes typed from Table 1 and results/data_preparation/split_summary.json)    Status: VALUES TYPED
+Figure S10  The two kinds of word removal
+  Schematic without data; no file.
+Figure S8  Macro-F1 on the reference part and the unseen source, pooled gap
+  Result file : results/registered_run_analyses/same_source_loss_and_pooled_gap.csv (columns seen, unseen_f1, gap; reference-part macro-F1 = unseen_f1 + gap, as in Table 2)    Status: VALUES TYPED (drawn by the authors in a diagram editor; no script in the package)
+Figure S11  Pooled gap against the same source in two roles
+  Script      : scripts/figures/draw_pooled_gap_vs_same_source_loss_figure.py; reads results/registered_run_analyses/same_source_loss_and_pooled_gap.csv    Status: RUNS ON RELEASE (the script runs without error; figure files not released)
+Figure 2  Sensitivity, specificity and AUROC of each encoder on the same source seen and unseen
+  Result file : results/stored_score_analyses/seen_part_sens_spec_auroc_by_encoder.csv
+  Script      : scripts/analysis_stored_scores/seen_part_sensitivity_specificity_auroc.py; inputs results/stored_scores/main_folds/    Status: REPRODUCED for the result file; the drawing is VALUES TYPED (diagram editor).
+Figure S9  Change in macro-F1 after removing word sets (unseen source)
+  Result file : results/registered_run_analyses/cue_removal_intervals_all_parts_1000_resamples.csv (1,000 resamples)
+  Script      : scripts/analysis_registered_runs/cue_removal_intervals_all_parts.py (REPRODUCED), scripts/figures/draw_word_removal_figure.py
+  Note        : this figure uses the 1,000-resample intervals; Table 3 uses the 10,000-resample intervals of the same predictions (the point values agree to within 0.0001).
+Figure 3  Listed words against random words
+  Result file : results/random_word_control/encoders_first_list_result.txt (encoders), results/random_word_control/tfidf_baseline_random_control_table.csv (baseline)
+  Script      : scripts/figures/draw_listed_vs_random_words_figure.py (counts 8 of 9 and 6 of 9 computed by the script); analyses: scripts/random_word_control/*
+  Status      : drawing script RUNS ON RELEASE; the result files NEED RAW RUNS (encoders) / NEED TEXT (baseline).
+
+====================================================================================================
+B. SUPPLEMENT TABLES
+====================================================================================================
+S1   Leakage audit (cleaning rules, loose-key match, flagged texts, gap after dropping, sentence embeddings, detector control)
+  Result file : results/leakage_audit/similarity_counts.csv, sensitivity_table.csv, gap_after_dropping.csv, control_table.csv, semantic_counts.csv, semantic_sensitivity.csv, semantic_gap_after_dropping.csv, semantic_control.csv, near_duplicate_changes_loose_key.json; results/data_preparation/removal_log.csv
+  Script      : scripts/leakage_audit/leakage_audit_character_similarity.py, scripts/leakage_audit/leakage_audit_sentence_embeddings.py, scripts/analysis_registered_runs/paired_comparisons_and_near_duplicate_check.py (near-duplicate section only)
+  Status      : NEEDS TEXT. The shares in the table (percent of texts) are computed from the counts of the result files and the sizes in results/data_preparation/split_summary.json.
+S2   Macro-F1 on Alhuri with intervals (1,000 resamples)
+  Result file : results/registered_run_analyses/alhuri_extra_test_macro_f1.csv
+  Script      : scripts/analysis_registered_runs/alhuri_extra_test_summary.py    Status: REPRODUCED (all 12 model-fold cells, the language-model value and the majority-class value equal the table)
+S3   Baseline trained on one source, tested on another
+S4   Same with equal training size and balanced controls
+  Result file : results/baseline_exploratory/single_source_transfer/results.json, summary.csv, predictions/
+  Script      : scripts/baseline_exploratory/run_single_source_transfer_tfidf.py    Status: NEEDS TEXT
+S5   Pooled training against one source, full size
+S6   Paired differences, pooled against single-source
+  Result file : results/baseline_exploratory/pooled_vs_single_source_paired/results.json, summary.csv, scores/
+  Script      : scripts/baseline_exploratory/run_pooled_vs_single_source_paired_tfidf.py    Status: NEEDS TEXT
+S7   Random-word control, encoders, 50 first-list words
+S8   Random-word control, encoders, clinical terms
+S9   Random-word control, encoders, dialect and function words
+  Result file : results/random_word_control/encoders_first_list_result.txt, encoders_clinical_terms_result.txt, encoders_dialect_function_words_result.txt
+  Script      : scripts/random_word_control/make_random_word_lists.py, run_random_control_encoders.py, analyse_random_control_first_list.py, analyse_random_control_clinical.py, analyse_random_control_dialect_function.py
+  Status      : NEEDS RAW RUNS (the per-run files of the control hold text-derived row hashes and are not released).
+S10  Random-word control, baseline
+  Result file : results/random_word_control/tfidf_baseline_random_control_table.csv, tfidf_baseline_random_control_results.json; results/registered_run_analyses/baseline_removal_auroc_and_control_lists.csv (threshold-free version)
+  Script      : scripts/random_word_control/run_tfidf_random_control.py; scripts/analysis_registered_runs/baseline_cue_removal_auroc_and_control_lists.py    Status: NEEDS TEXT
+S11  Overfitting diagnostics of the 45 encoder runs
+  Result file : results/registered_run_analyses/overfitting_diagnostics.txt
+  Script      : scripts/analysis_registered_runs/overfitting_diagnostics.py    Status: REPRODUCED (the nine rows validation / reference / unseen equal the table)
+S12  Optimiser search for the baseline
+S13  Settings of the search
+  Result file : results/baseline_exploratory/optimiser_search/fold_AraDepSu.json, fold_DCAT10.json, fold_AMG.json (settings are listed in the script)
+  Script      : scripts/baseline_exploratory/run_optimiser_search_tfidf.py    Status: NEEDS TEXT
+S14  Unseen texts with and without a clinical term of the list
+  Result file : results/registered_run_analyses/errors_by_clinical_term_presence.csv
+  Script      : scripts/analysis_registered_runs/errors_by_clinical_term_presence.py    Status: NEEDS TEXT
+S15  Class sizes of the cue lists
+  Result file : results/cue_word_lists/cue_lists_per_fold.json (count the words per class)    Status: counted from the file
+S16  Encoders trained on one source, macro-F1
+S17  Encoders trained on one source, AUROC
+  Result file : results/encoders_exploratory/single_source_encoders_3_seeds.csv
+  Script      : scripts/encoders_stored_scores/finetune_single_source.py, scripts/encoders_stored_scores/analyse_single_source.py
+  Status      : NEEDS RAW RUNS. The CSV is the summary of the runs; the per-run files are not released.
+S18  Source identifiability
+  Result file : results/registered_run_analyses/source_identifiability.json
+  Script      : scripts/analysis_registered_runs/source_identifiability.py    Status: NEEDS TEXT
+S19  Equal class share
+  Result file : results/registered_run_analyses/equal_class_share_loss.csv; results/registered_run_analyses/prevalence_paired_difference_original_runs.csv (named in the caption)
+  Script      : scripts/analysis_registered_runs/equal_class_share_loss.py, equal_class_share_paired_difference.py, analyse_prevalence_standardised.py    Status: REPRODUCED (both files)
+S20  Sensitivity, specificity, AUROC, seen and unseen
+  Result file : results/stored_score_analyses/seen_part_sens_spec_auroc_by_encoder.csv
+  Script      : scripts/analysis_stored_scores/seen_part_sensitivity_specificity_auroc.py    Status: REPRODUCED
+S21  Label B (suicidal-ideation texts set aside)
+  Result file : results/stored_score_analyses/ideation_excluded_vs_main_encoder_seed_means.csv (encoders); results/registered_run_analyses/baseline_three_class_and_ideation_excluded.json (baseline)
+  Script      : scripts/analysis_stored_scores/ideation_excluded_vs_main_summary.py (REPRODUCED), scripts/analysis_registered_runs/baseline_three_class_and_ideation_excluded.py (NEEDS TEXT)
+S22  Unseen-source AUROC with and without a listed word
+  Result file : results/stored_score_analyses/cue_presence_split_MARBERT.csv, cue_presence_split_CAMeLBERT.csv, cue_presence_split_AraBERT_Colab.csv
+  Script      : scripts/analysis_stored_scores/auroc_by_listed_word_presence.py    Status: NEEDS TEXT
+S23  Test-time input changes
+  Result file : results/stored_score_analyses/test_time_input_changes_effects_{MARBERT,CAMeLBERT,AraBERT}.csv (with ..._check_vs_registered_* and ..._changed_shares_*)
+  Script      : scripts/encoders_stored_scores/finetune_loso_test_time_input_changes.py (runs), scripts/analysis_stored_scores/test_time_input_changes_effects.py (analysis; RUNS ON RELEASE with results/stored_scores/test_time_input_changes/)
+S24  Test-time deletion of listed words against random words
+  Result file : results/stored_score_analyses/test_time_random_deletion_control.csv
+  Script      : scripts/analysis_stored_scores/test_time_random_word_deletion_control.py    Status: REPRODUCED
+S25  Composite (mood dataset) match counts in AraDepSu
+  Result file : results/registered_run_analyses/aradepsu_composite_match_counts.csv
+  Script      : scripts/analysis_registered_runs/aradepsu_mood_dataset_overlap_counts.py    Status: NEEDS TEXT (and the public mood dataset)
+S26  In-source ceiling of the baseline; size-matched contrast
+  Result file : results/registered_run_analyses/baseline_in_source_ceiling.csv, baseline_size_matched_source_contrast.csv, baseline_ceiling_and_size_matched_results.json
+  Script      : scripts/analysis_registered_runs/baseline_in_source_ceiling.py, baseline_size_matched_source_contrast.py, baseline_ceiling_and_size_matched_loss.py    Status: NEEDS TEXT
+S27  Unanimous disagreement with the label
+  Result file : results/stored_score_analyses/unanimous_disagreement_proxy.csv
+  Script      : scripts/analysis_stored_scores/unanimous_disagreement_proxy.py    Status: REPRODUCED
+S28  Nested search for the training settings (three encoders)
+  NO SOURCE FILE (see section C).
+S29  Probability-based measures of the three encoders (loss measures, 10,000 resamples)
+  Result file : results/stored_score_analyses/main_loso_metrics.csv
+  Script      : scripts/analysis_stored_scores/probability_based_measures_main_folds.py; table rows: scripts/analysis_stored_scores/build_second_platform_table_rows.py    Status: RUNS ON RELEASE (rows file REPRODUCED)
+S30  Agreement of the stored-score runs with the registered runs
+  Result file : results/stored_score_analyses/second_platform_table_rows.txt (block %AGREEROWS)
+  Script      : scripts/analysis_stored_scores/build_second_platform_table_rows.py    Status: REPRODUCED (file identical)
+S31  Threshold sensitivity
+  Result file : results/stored_score_analyses/main_loso_threshold_sensitivity.csv
+  Script      : scripts/analysis_stored_scores/probability_based_measures_main_folds.py    Status: RUNS ON RELEASE
+S32  Threshold rules and prior shift
+  Result file : results/stored_score_analyses/threshold_and_prior_shift.csv
+  Script      : scripts/analysis_stored_scores/threshold_rules_and_prior_shift.py    Status: RUNS ON RELEASE
+S33  MARBERT ceiling, five seeds
+  Result file : results/stored_score_analyses/in_source_ceiling_summary_marbert.csv
+  Script      : scripts/analysis_stored_scores/in_source_ceiling_vs_registered_summary.py, scripts/analysis_stored_scores/marbert_ceiling_summary_five_seeds.py    Status: REPRODUCED (see note on the AUROC of seed 1 for AraDepSu in the build report)
+S34  MARBERT retrained without word sets, stored scores
+  Result file : results/stored_score_analyses/removal_retrained_summary_marbert.csv
+  Script      : scripts/analysis_stored_scores/removal_retrained_summary.py    Status: REPRODUCED (every cell equals the table)
+
+====================================================================================================
+C. SUPPLEMENT FIGURES
+====================================================================================================
+Fig S1  Leakage audit by threshold      : values in results/leakage_audit/similarity_counts.csv, gap_after_dropping.csv    (diagram drawn by the authors; no drawing script in the package)
+Fig S2  Baseline source-to-source       : values in results/baseline_exploratory/single_source_transfer/summary.csv    (diagram drawn by the authors; no drawing script in the package)
+Fig S3  Pretraining-exposure probe      : values in results/pretraining_exposure_probe/pretrain_probe_summary.csv, pretrain_probe_length_adjusted.csv; script scripts/leakage_audit/pretraining_exposure_probe.py (NEEDS TEXT)    (diagram drawn by the authors; no drawing script in the package)
+Fig S4  Encoder source-to-source        : values in results/encoders_exploratory/single_source_encoders_3_seeds.csv    (diagram drawn by the authors; no drawing script in the package)
+Fig S5  Nested search (MARBERT)         : scripts/figures/draw_nested_search_figure.py (values typed in the script); NO SOURCE FILE
+Fig S6  Threshold rules, gain over default : values in results/stored_score_analyses/threshold_and_prior_shift.csv    (diagram drawn by the authors; no drawing script in the package)
+Fig S7  Retraining without words, MARBERT : values in results/stored_score_analyses/removal_retrained_summary_marbert.csv (columns unseen_original_text_same_platform_*)    (diagram drawn by the authors; no drawing script in the package)
+
+====================================================================================================
+D. NUMBERS QUOTED IN THE TEXT (not in a table)
+====================================================================================================
+Seed-aware intervals of the same-source loss      results/registered_run_analyses/seed_aware_loss_intervals.csv (2,000 resamples)        scripts/analysis_registered_runs/seed_aware_loss_intervals.py   REPRODUCED
+Per-seed same-source loss                          results/registered_run_analyses/per_seed_loss_registered.csv                          per_seed_same_source_loss.py   REPRODUCED
+Effect of the five-seed vote                       results/registered_run_analyses/ensembling_effect_registered.csv                      ensembling_effect_vote_vs_single_seed.py   REPRODUCED
+Seen part resampled by distinct text               results/registered_run_analyses/registered_loss_distinct_text_vs_rows.csv              registered_loss_distinct_text_bootstrap.py   REPRODUCED
+Seen part by fold (training partner)               results/registered_run_analyses/seen_part_by_fold_registered.csv                       seen_part_by_fold_and_partner.py   REPRODUCED
+Model comparisons on identical texts               results/registered_run_analyses/model_comparisons_10000_resamples.csv                  cue_removal_and_model_comparisons.py   REPRODUCED
+Rule "clinical term present => depressed"          results/registered_run_analyses/one_rule_clinical_term_predictor.txt                   one_rule_clinical_term_predictor.py   REPRODUCED (arithmetic on counts printed in the paper)
+Label purity of the listed words                   results/registered_run_analyses/cue_word_label_purity_counts_by_source.csv             cue_word_label_purity_counts.py   NEEDS TEXT
+Listed words that survive exact-token removal      results/registered_run_analyses/residual_cue_words.json                                residual_cue_words.py   NEEDS TEXT
+AUROC loss, pooled against mean of folds           results/stored_score_analyses/auroc_loss_definitions.csv                               auroc_loss_pooled_vs_mean_of_folds.py   REPRODUCED
+Prediction files of the registered runs            results/registered_runs/predictions/ : TF-IDF LR (3 files), encoders: 3 models x 5 conditions x 3 folds x 5 seeds = 225 files; rows [source, row index, label, prediction]
+Zero-shot predictions and prompt                   results/zero_shot_llm/llm_predictions_all_texts.jsonl (34,104 rows), llm_predictions_prompt_development_texts.jsonl (198 rows), prompt.txt    scripts/registered_runs/llm_zero_shot.py
+Split lists                                        results/data_preparation/split_lists.csv (fold, part, source, row index)
+
+====================================================================================================
+E. TABLES OR FIGURES WITHOUT A REPRODUCIBLE SOURCE FILE IN THIS PACKAGE
+====================================================================================================
+  S28 and Figure S5 : the per-run outputs of the nested search are not in the package; the scripts (finetune_nested_inner_search.py, summarise_nested_search.py) and the values typed in draw_nested_search_figure.py are. The numbers of S28 cannot be re-derived from released files.
+  S16, S17, Fig S4  : only the summary CSV of the single-source encoder runs is in the package (the per-run files are not).
+  Tables S7-S9, Fig 7 (encoders) : only the result text files of the random-word control are in the package (the per-run files are not).
+  Figure S10 and Figures S1-S4, S6, S7 : diagrams drawn by the authors from the values of the result files named above; no drawing script.

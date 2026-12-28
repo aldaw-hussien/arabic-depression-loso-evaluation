@@ -1,0 +1,29 @@
+PRIVACY SCAN (counts only; no matched string is printed)
+files scanned: 550   total size: 365.3 MB
+cue-word allow-list entries: 99
+
+TOTALS
+  A_arabic_run_8plus_allowed: 25
+  A_files_with_any_arabic_letters: 11
+  B_hex_32_40_64_allowed: 633
+  C_email_allowed: 2
+  C_url_allowed: 4
+  info_scanner_file_checked_for_A_only: 1
+
+FILES WITH NON-ALLOWED FINDINGS (file: counts)
+  none
+
+FILES WITH ARABIC LETTERS OUTSIDE THE CUE-WORD FILE (file: count of files = 1 each)
+  results/registered_run_analyses/cue_word_label_purity_counts_by_source.csv
+  scripts/analysis_registered_runs/aradepsu_mood_dataset_overlap_counts.py
+  scripts/analysis_registered_runs/paired_comparisons_and_near_duplicate_check.py
+  scripts/analysis_registered_runs/residual_cue_words.py
+  scripts/analysis_stored_scores/auroc_by_listed_word_presence.py
+  scripts/data_preparation/build_clean_sources.py
+  scripts/data_preparation/build_splits_and_cue_lists.py
+  scripts/encoders_stored_scores/finetune_loso_test_time_input_changes.py
+  scripts/random_word_control/run_tfidf_random_control.py
+  scripts/registered_runs/finetune_loso_encoders.py
+  supplement/Hussien_Alkindy_Out-of-Source_Generalisation_of_Arabic_Depression_Classifiers_Supplementary_Material.pdf
+
+RESULT: PASS (no non-allowed finding)

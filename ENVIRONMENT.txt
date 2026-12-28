@@ -1,0 +1,37 @@
+COMPUTING ENVIRONMENT AND SOFTWARE VERSIONS
+
+1. Hardware
+All encoder and language-model training and inference were run on one NVIDIA Tesla T4 GPU (15.6 GB), on two platforms:
+  - Google Colab: the registered runs of the three encoders, the zero-shot language-model run, and the AraBERT stored-score runs of the main folds.
+  - Kaggle: the stored-score runs of MARBERT and CAMeLBERT (main folds), the label-B runs, the in-source ceiling runs, the retraining-without-words runs, and the test-time input-change runs of the three encoders.
+All analyses of predictions and scores (bootstrap intervals, tables, figures) are CPU-only.
+
+2. Software recorded INSIDE the result files (results/stored_scores/*)
+  Kaggle runs (MARBERT and CAMeLBERT main folds; label B of the three encoders; MARBERT ceiling; MARBERT retraining without words; test-time input changes of the three encoders):
+    device Tesla T4, torch 2.11.0+cu130, transformers 5.20.2
+  Colab runs (AraBERT main folds, stored scores):
+    device Tesla T4, torch 2.14.1+cu130, transformers 5.24.1
+  The registered predictions (results/registered_runs/predictions) carry no software record. For them, the software of the Colab runtime in which the encoder notebook was checked is:
+    Python 3.13.18, CUDA 13.0, torch 2.14.1+cu130, transformers 5.24.1, tokenizers 0.23.3, accelerate 1.16.0, scikit-learn 1.6.1, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, sentencepiece 0.2.3, peft 0.22.0, safetensors 0.8.0, openpyxl 3.1.5.
+  No log of package versions was kept during the training sessions of the registered runs. The encoder notebook installs transformers without a pinned version, so the sessions used the version that the Colab image provided. From the public Colab image record, the earlier encoder runs (original text and first cue-removal runs) used transformers 5.23.0 and the runs with the reviewed word lists used transformers 5.24.1 (torch 2.14.1+cu130, tokenizers 0.23.3, huggingface_hub 1.33.0, accelerate 1.16.0, safetensors 0.8.0, numpy 2.4.6, pandas 2.2.3, scikit-learn 1.6.1, scipy 1.16.3, openpyxl 3.1.5, datasets 4.8.5 and 5.0.1 respectively). These image-record versions are a reconstruction, not a log of the training sessions.
+  The zero-shot language-model notebooks install transformers, accelerate and bitsandbytes with the latest version available on the day; those version numbers were not printed and are not recorded.
+
+3. Checkpoints (Hugging Face Hub commit)
+  aubmindlab/bert-base-arabertv02              016fb9d6768f522a59c6e0d2d5d5d43a4e1bff60
+  UBC-NLP/MARBERT                              88e1fa192dd723cf0b3563500aec46209762eb22
+  CAMeL-Lab/bert-base-arabic-camelbert-mix     9be352797bdf28a9ae21e2ae582aaaca7abdb22d
+  Qwen/Qwen3-8B                                b968826d9c46dd6066d109eabc6255188de91218
+  sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (leakage audit): used as published on the Hub, commit not recorded.
+  (The weights file of the CAMeLBERT checkpoint on the Kaggle platform is recorded at commit c0404c182edd81ebeda5340198fd0202fd308d57.)
+
+4. Training settings of all encoder runs
+  learning rate 2e-5, batch size 32, maximum length 128 tokens, 3 epochs, class-weighted cross-entropy, 16-bit precision, best epoch chosen on the validation part only, seeds 1 to 5 (one fine-tuning seed per run), prediction of the unseen source by majority vote of the five seeds. The settings are stored in the "hparams" field of every run file.
+
+5. Determinism
+  The training scripts seed torch and numpy but do not set deterministic GPU kernels. Re-running a seed reproduces a result closely but not bit for bit. The released prediction and score files are the original outputs.
+
+6. Software used to check the analysis scripts of this package (CPU)
+  Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2. With these versions the released analysis scripts reproduced the released result files listed in README.txt (section 5) exactly, although the original analyses were run with older versions (scikit-learn 1.6.1, pandas 2.2.3, numpy 2.4.6, scipy 1.16.3).
+
+7. Random numbers in analyses
+  Bootstrap intervals: percentile intervals of 95%; generator seed 20260101 (numpy RandomState or default_rng, as stated in each script); 10,000 resamples for the tables of the main text (Tables 2 and 3, Table S19) and 1,000 resamples for the exploratory tables, where the number is stated in the table caption or text. Holm correction as stated in each script.

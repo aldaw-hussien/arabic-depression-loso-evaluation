@@ -1,0 +1,797 @@
+{
+ "single__AraDepSu__fold_DCAT10": {
+  "validation_macro_f1": 0.8862804777047883,
+  "chosen_C": 1,
+  "n_train": 16075,
+  "seconds": 45.5
+ },
+ "single__AraDepSu__fold_AMG": {
+  "validation_macro_f1": 0.883926417753177,
+  "chosen_C": 1,
+  "n_train": 16075,
+  "seconds": 36.7
+ },
+ "single__DCAT10__fold_AraDepSu": {
+  "validation_macro_f1": 0.985858354998143,
+  "chosen_C": 10,
+  "n_train": 7918,
+  "seconds": 51.2
+ },
+ "single__DCAT10__fold_AMG": {
+  "validation_macro_f1": 0.9878779963185026,
+  "chosen_C": 1,
+  "n_train": 7919,
+  "seconds": 17.1
+ },
+ "single__AMG__fold_AraDepSu": {
+  "validation_macro_f1": 0.7333825592557041,
+  "chosen_C": 0.1,
+  "n_train": 2454,
+  "seconds": 59.0
+ },
+ "single__AMG__fold_DCAT10": {
+  "validation_macro_f1": 0.7693758491169185,
+  "chosen_C": 1,
+  "n_train": 2454,
+  "seconds": 28.1
+ },
+ "pooled__pool__fold_AraDepSu": {
+  "validation_macro_f1": 0.9431710495864749,
+  "chosen_C": 1,
+  "n_train": 10372,
+  "seconds": 54.6
+ },
+ "pooled__pool__fold_DCAT10": {
+  "validation_macro_f1": 0.8687938740527048,
+  "chosen_C": 1,
+  "n_train": 18529,
+  "seconds": 50.6
+ },
+ "pooled__pool__fold_AMG": {
+  "validation_macro_f1": 0.9135328787756367,
+  "chosen_C": 10,
+  "n_train": 23994,
+  "seconds": 43.3
+ },
+ "_analysis": {
+  "AraDepSu": {
+   "n_test": 20095,
+   "models": {
+    "single__DCAT10__fold_AraDepSu": {
+     "label": "DCAT10 alone (fold AraDepSu)",
+     "macro_f1": 0.6738953783088746,
+     "auroc": 0.7386812304464606,
+     "auroc_ci95": [
+      0.7308871121658338,
+      0.7464272863416229
+     ],
+     "oracle_threshold_macro_f1": 0.685318032905124,
+     "predicted_positive_share": 0.4428962428464792,
+     "equal_size_macro_f1_mean": 0.6533662378349676,
+     "equal_size_macro_f1_sd": 0.013238757136763629,
+     "equal_size_auroc_mean": 0.7074045292655853,
+     "equal_size_auroc_sd": 0.012202741546683521,
+     "equal_size_auroc_ci95": [
+      0.699862226917606,
+      0.7151575452423133
+     ]
+    },
+    "single__AMG__fold_AraDepSu": {
+     "label": "AMG alone (fold AraDepSu)",
+     "macro_f1": 0.631150287451567,
+     "auroc": 0.8296776647392882,
+     "auroc_ci95": [
+      0.8241393315945171,
+      0.834989871504956
+     ],
+     "oracle_threshold_macro_f1": 0.7459327889557261,
+     "predicted_positive_share": 0.13953719830803682,
+     "equal_size_macro_f1_mean": 0.631150287451567,
+     "equal_size_macro_f1_sd": 0.0,
+     "equal_size_auroc_mean": 0.8296776647392882,
+     "equal_size_auroc_sd": 0.0,
+     "equal_size_auroc_ci95": [
+      0.824139331594517,
+      0.834989871504956
+     ]
+    },
+    "pooled__pool__fold_AraDepSu": {
+     "label": "pooled (fold AraDepSu)",
+     "macro_f1": 0.7064855671939576,
+     "auroc": 0.8040227067629254,
+     "auroc_ci95": [
+      0.7976760507632213,
+      0.8103880228803788
+     ],
+     "oracle_threshold_macro_f1": 0.7308120804059521,
+     "predicted_positive_share": 0.25623289375466535,
+     "equal_size_macro_f1_mean": 0.6620103848110379,
+     "equal_size_macro_f1_sd": 0.015886929890414066,
+     "equal_size_auroc_mean": 0.7533531506955574,
+     "equal_size_auroc_sd": 0.01872828185132315,
+     "equal_size_auroc_ci95": [
+      0.7471126734211204,
+      0.7595071145488815
+     ]
+    }
+   },
+   "paired_differences": [
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "AMG alone (fold AraDepSu)",
+     "auroc_full": {
+      "diff": -0.09108482991466305,
+      "ci95": [
+       -0.09837105232287047,
+       -0.08363426821301946
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.12234261354733889,
+      "ci95": [
+       -0.12945443409015348,
+       -0.11506681139358672
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "pooled (fold AraDepSu)",
+     "auroc_full": {
+      "diff": -0.06536993635399435,
+      "ci95": [
+       -0.06960993664933847,
+       -0.06131499758897923
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.045946009700946644,
+      "ci95": [
+       -0.04979168883290532,
+       -0.04197623568943052
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "AMG alone (fold AraDepSu)",
+     "b": "pooled (fold AraDepSu)",
+     "auroc_full": {
+      "diff": 0.025714893560668695,
+      "ci95": [
+       0.020209667881206806,
+       0.03106806511730611
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": 0.07639660384639224,
+      "ci95": [
+       0.07072998662760573,
+       0.08200893201146489
+      ],
+      "excludes_zero": true
+     }
+    }
+   ]
+  },
+  "DCAT10": {
+   "n_test": 9898,
+   "models": {
+    "single__AraDepSu__fold_DCAT10": {
+     "label": "AraDepSu alone (fold DCAT10)",
+     "macro_f1": 0.7599674786578692,
+     "auroc": 0.9026488289502335,
+     "auroc_ci95": [
+      0.8967910896558662,
+      0.908172253070004
+     ],
+     "oracle_threshold_macro_f1": 0.816844561367006,
+     "predicted_positive_share": 0.2989492826833704,
+     "equal_size_macro_f1_mean": 0.7117953718763517,
+     "equal_size_macro_f1_sd": 0.019748415954688434,
+     "equal_size_auroc_mean": 0.8379154770725211,
+     "equal_size_auroc_sd": 0.014841389150605707,
+     "equal_size_auroc_ci95": [
+      0.8310104172750872,
+      0.8451079695412141
+     ]
+    },
+    "single__AMG__fold_DCAT10": {
+     "label": "AMG alone (fold DCAT10)",
+     "macro_f1": 0.557058906904514,
+     "auroc": 0.8633542616979326,
+     "auroc_ci95": [
+      0.8564656047796522,
+      0.8697892857615159
+     ],
+     "oracle_threshold_macro_f1": 0.785327016949763,
+     "predicted_positive_share": 0.13164275611234594,
+     "equal_size_macro_f1_mean": 0.557058906904514,
+     "equal_size_macro_f1_sd": 0.0,
+     "equal_size_auroc_mean": 0.8633542616979326,
+     "equal_size_auroc_sd": 0.0,
+     "equal_size_auroc_ci95": [
+      0.8564656047796522,
+      0.8697892857615159
+     ]
+    },
+    "pooled__pool__fold_DCAT10": {
+     "label": "pooled (fold DCAT10)",
+     "macro_f1": 0.7636517378211157,
+     "auroc": 0.9235909732234602,
+     "auroc_ci95": [
+      0.9185333763256922,
+      0.9286789275816233
+     ],
+     "oracle_threshold_macro_f1": 0.8405332329199628,
+     "predicted_positive_share": 0.29682764194786826,
+     "equal_size_macro_f1_mean": 0.7068271773428328,
+     "equal_size_macro_f1_sd": 0.010627244099713915,
+     "equal_size_auroc_mean": 0.8564369103039585,
+     "equal_size_auroc_sd": 0.01026931147143593,
+     "equal_size_auroc_ci95": [
+      0.8498942315621285,
+      0.8627734599705548
+     ]
+    }
+   },
+   "paired_differences": [
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "AMG alone (fold DCAT10)",
+     "auroc_full": {
+      "diff": 0.03930064866329841,
+      "ci95": [
+       0.03234797831728241,
+       0.046399932988283626
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.025383249386905837,
+      "ci95": [
+       -0.03271391291652648,
+       -0.01768753996667515
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "pooled (fold DCAT10)",
+     "auroc_full": {
+      "diff": -0.020931701697761484,
+      "ci95": [
+       -0.022841364491768924,
+       -0.019009219569661333
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.018500219116842298,
+      "ci95": [
+       -0.021044043403147358,
+       -0.01600542895874197
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "AMG alone (fold DCAT10)",
+     "b": "pooled (fold DCAT10)",
+     "auroc_full": {
+      "diff": -0.060232350361059894,
+      "ci95": [
+       -0.06644066583137659,
+       -0.054150764121206445
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": 0.006883030270063539,
+      "ci95": [
+       0.00023976538963620125,
+       0.013413272320611867
+      ],
+      "excludes_zero": true
+     }
+    }
+   ]
+  },
+  "AMG": {
+   "n_test": 3067,
+   "models": {
+    "single__AraDepSu__fold_AMG": {
+     "label": "AraDepSu alone (fold AMG)",
+     "macro_f1": 0.6625268374722679,
+     "auroc": 0.7724298328602964,
+     "auroc_ci95": [
+      0.7530479827153356,
+      0.7911797974070293
+     ],
+     "oracle_threshold_macro_f1": 0.664407410802264,
+     "predicted_positive_share": 0.2520378219758722,
+     "equal_size_macro_f1_mean": 0.6319180499524746,
+     "equal_size_macro_f1_sd": 0.016871327677121253,
+     "equal_size_auroc_mean": 0.7342039373963642,
+     "equal_size_auroc_sd": 0.011017073892992084,
+     "equal_size_auroc_ci95": [
+      0.7147947112280733,
+      0.7527755645567024
+     ]
+    },
+    "single__DCAT10__fold_AMG": {
+     "label": "DCAT10 alone (fold AMG)",
+     "macro_f1": 0.6105331934540794,
+     "auroc": 0.7468445132806381,
+     "auroc_ci95": [
+      0.7256307287259128,
+      0.7673737881262501
+     ],
+     "oracle_threshold_macro_f1": 0.6494090921305001,
+     "predicted_positive_share": 0.46103684382132376,
+     "equal_size_macro_f1_mean": 0.5956820154292869,
+     "equal_size_macro_f1_sd": 0.008472003003870248,
+     "equal_size_auroc_mean": 0.7240508107750684,
+     "equal_size_auroc_sd": 0.012225742677105723,
+     "equal_size_auroc_ci95": [
+      0.703165455417157,
+      0.7448836044740649
+     ]
+    },
+    "pooled__pool__fold_AMG": {
+     "label": "pooled (fold AMG)",
+     "macro_f1": 0.6693876819585355,
+     "auroc": 0.7887655008596047,
+     "auroc_ci95": [
+      0.7708651976477303,
+      0.8066849582015994
+     ],
+     "oracle_threshold_macro_f1": 0.669654712280435,
+     "predicted_positive_share": 0.309422888816433,
+     "equal_size_macro_f1_mean": 0.6489230848149816,
+     "equal_size_macro_f1_sd": 0.015522126671257378,
+     "equal_size_auroc_mean": 0.7532399212622456,
+     "equal_size_auroc_sd": 0.012955805889299331,
+     "equal_size_auroc_ci95": [
+      0.7359128987380665,
+      0.7705614834580702
+     ]
+    }
+   },
+   "paired_differences": [
+    {
+     "a": "AraDepSu alone (fold AMG)",
+     "b": "DCAT10 alone (fold AMG)",
+     "auroc_full": {
+      "diff": 0.02568168460474396,
+      "ci95": [
+       0.006701188027368724,
+       0.04519690591453831
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": 0.010218113140417984,
+      "ci95": [
+       -0.009209033258990923,
+       0.031050740747849963
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold AMG)",
+     "b": "pooled (fold AMG)",
+     "auroc_full": {
+      "diff": -0.016410301147854356,
+      "ci95": [
+       -0.02572862067265749,
+       -0.006668562493462619
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.019018943087726448,
+      "ci95": [
+       -0.02794846464816396,
+       -0.009762524273572914
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AMG)",
+     "b": "pooled (fold AMG)",
+     "auroc_full": {
+      "diff": -0.042091985752598315,
+      "ci95": [
+       -0.057655476179282954,
+       -0.027522040153802652
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.02923705622814443,
+      "ci95": [
+       -0.04344863232064626,
+       -0.015062907797597825
+      ],
+      "excludes_zero": true
+     }
+    }
+   ]
+  },
+  "Alhuri": {
+   "n_test": 1044,
+   "models": {
+    "single__AraDepSu__fold_DCAT10": {
+     "label": "AraDepSu alone (fold DCAT10)",
+     "macro_f1": 0.7466210114388923,
+     "auroc": 0.8327271793102689,
+     "auroc_ci95": [
+      0.8050875692543692,
+      0.8573728076170029
+     ],
+     "oracle_threshold_macro_f1": 0.7691094244253751,
+     "predicted_positive_share": 0.34195402298850575,
+     "equal_size_macro_f1_mean": 0.7124397847152686,
+     "equal_size_macro_f1_sd": 0.011229430143673244,
+     "equal_size_auroc_mean": 0.793445462652716,
+     "equal_size_auroc_sd": 0.017140200440155386,
+     "equal_size_auroc_ci95": [
+      0.7651568903480783,
+      0.817705467615776
+     ]
+    },
+    "single__DCAT10__fold_AraDepSu": {
+     "label": "DCAT10 alone (fold AraDepSu)",
+     "macro_f1": 0.7138157894736843,
+     "auroc": 0.8142379524594194,
+     "auroc_ci95": [
+      0.788553098807148,
+      0.8388194364555365
+     ],
+     "oracle_threshold_macro_f1": 0.7575237925624546,
+     "predicted_positive_share": 0.6254789272030651,
+     "equal_size_macro_f1_mean": 0.6860978995884646,
+     "equal_size_macro_f1_sd": 0.01731082427030735,
+     "equal_size_auroc_mean": 0.7712393066723429,
+     "equal_size_auroc_sd": 0.014375845791577895,
+     "equal_size_auroc_ci95": [
+      0.7451959984461664,
+      0.7971755642535808
+     ]
+    },
+    "single__AMG__fold_AraDepSu": {
+     "label": "AMG alone (fold AraDepSu)",
+     "macro_f1": 0.6829833604317294,
+     "auroc": 0.8051896815581155,
+     "auroc_ci95": [
+      0.7793884230889272,
+      0.8315145314430822
+     ],
+     "oracle_threshold_macro_f1": 0.7423085569569148,
+     "predicted_positive_share": 0.28639846743295017,
+     "equal_size_macro_f1_mean": 0.6829833604317294,
+     "equal_size_macro_f1_sd": 0.0,
+     "equal_size_auroc_mean": 0.8051896815581155,
+     "equal_size_auroc_sd": 0.0,
+     "equal_size_auroc_ci95": [
+      0.7793884230889272,
+      0.8315145314430823
+     ]
+    },
+    "pooled__pool__fold_AraDepSu": {
+     "label": "pooled (fold AraDepSu)",
+     "macro_f1": 0.7680962538964544,
+     "auroc": 0.8249340325818492,
+     "auroc_ci95": [
+      0.7996403173718326,
+      0.8502948799582593
+     ],
+     "oracle_threshold_macro_f1": 0.7710725868973838,
+     "predicted_positive_share": 0.4779693486590038,
+     "equal_size_macro_f1_mean": 0.7259665516674287,
+     "equal_size_macro_f1_sd": 0.020070449792477952,
+     "equal_size_auroc_mean": 0.7894165874568322,
+     "equal_size_auroc_sd": 0.01892954918609155,
+     "equal_size_auroc_ci95": [
+      0.765795875058955,
+      0.8128562405170235
+     ]
+    },
+    "pooled__pool__fold_DCAT10": {
+     "label": "pooled (fold DCAT10)",
+     "macro_f1": 0.7503943974848923,
+     "auroc": 0.8416378269470022,
+     "auroc_ci95": [
+      0.8151585739351622,
+      0.864477974725656
+     ],
+     "oracle_threshold_macro_f1": 0.7748445138654996,
+     "predicted_positive_share": 0.3400383141762452,
+     "equal_size_macro_f1_mean": 0.7220119961781546,
+     "equal_size_macro_f1_sd": 0.011642388514446187,
+     "equal_size_auroc_mean": 0.8014422918127003,
+     "equal_size_auroc_sd": 0.015117088070437995,
+     "equal_size_auroc_ci95": [
+      0.7760318287804391,
+      0.8246491319835884
+     ]
+    },
+    "pooled__pool__fold_AMG": {
+     "label": "pooled (fold AMG)",
+     "macro_f1": 0.7712751855779427,
+     "auroc": 0.8337143968614555,
+     "auroc_ci95": [
+      0.808380716833627,
+      0.8573700546616594
+     ],
+     "oracle_threshold_macro_f1": 0.7737337819768724,
+     "predicted_positive_share": 0.44157088122605365,
+     "equal_size_macro_f1_mean": 0.728275211640296,
+     "equal_size_macro_f1_sd": 0.013420976286185264,
+     "equal_size_auroc_mean": 0.802474649794666,
+     "equal_size_auroc_sd": 0.01397462717308199,
+     "equal_size_auroc_ci95": [
+      0.7782117785780803,
+      0.8256547300672246
+     ]
+    }
+   },
+   "paired_differences": [
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "DCAT10 alone (fold AraDepSu)",
+     "auroc_full": {
+      "diff": 0.0186531924391099,
+      "ci95": [
+       -0.0054218559691844356,
+       0.04068687476228837
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": 0.022392085282427865,
+      "ci95": [
+       -0.00524718930657114,
+       0.047727096714065644
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "AMG alone (fold AraDepSu)",
+     "auroc_full": {
+      "diff": 0.0273448944228305,
+      "ci95": [
+       0.004357941047545003,
+       0.04981666587238737
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.011736845874256718,
+      "ci95": [
+       -0.03509370746815451,
+       0.010892222709128617
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "pooled (fold AraDepSu)",
+     "auroc_full": {
+      "diff": 0.00796613346260222,
+      "ci95": [
+       -0.015124942177183548,
+       0.030321903631816544
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": 0.00434832066942048,
+      "ci95": [
+       -0.020750450876551276,
+       0.02724945630801869
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "pooled (fold DCAT10)",
+     "auroc_full": {
+      "diff": -0.008943024906124974,
+      "ci95": [
+       -0.015358019198639775,
+       -0.0027130972064845493
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.008029779266654047,
+      "ci95": [
+       -0.016714968590247185,
+       0.0007900066939990752
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AraDepSu alone (fold DCAT10)",
+     "b": "pooled (fold AMG)",
+     "auroc_full": {
+      "diff": -0.0009003712810532472,
+      "ci95": [
+       -0.015513451045334404,
+       0.012864617806260558
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": -0.00903055040723233,
+      "ci95": [
+       -0.023535122934288482,
+       0.0046562633686757044
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "AMG alone (fold AraDepSu)",
+     "auroc_full": {
+      "diff": 0.008691701983720601,
+      "ci95": [
+       -0.014815428367098806,
+       0.03556150908129699
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": -0.03412893115668458,
+      "ci95": [
+       -0.05993819389626312,
+       -0.00669619696309856
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "pooled (fold AraDepSu)",
+     "auroc_full": {
+      "diff": -0.01068705897650768,
+      "ci95": [
+       -0.022828086320878144,
+       0.0007784506259791654
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": -0.018043764613007385,
+      "ci95": [
+       -0.031090770219423906,
+       -0.004651982436475936
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "pooled (fold DCAT10)",
+     "auroc_full": {
+      "diff": -0.027596217345234875,
+      "ci95": [
+       -0.048799723481274246,
+       -0.0033667859654283065
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.03042186454908191,
+      "ci95": [
+       -0.053857565401317996,
+       -0.004229602548910774
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "DCAT10 alone (fold AraDepSu)",
+     "b": "pooled (fold AMG)",
+     "auroc_full": {
+      "diff": -0.019553563720163147,
+      "ci95": [
+       -0.03763611101249013,
+       -0.0023238058052315364
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": -0.031422635689660194,
+      "ci95": [
+       -0.04912115906882032,
+       -0.013166431168709324
+      ],
+      "excludes_zero": true
+     }
+    },
+    {
+     "a": "AMG alone (fold AraDepSu)",
+     "b": "pooled (fold AraDepSu)",
+     "auroc_full": {
+      "diff": -0.01937876096022828,
+      "ci95": [
+       -0.0414122924861828,
+       0.0031083983646655222
+      ],
+      "excludes_zero": false
+     },
+     "auroc_equal_size": {
+      "diff": 0.0160851665436772,
+      "ci95": [
+       -0.0064861795271383745,
+       0.03836031996113784
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AMG alone (fold AraDepSu)",
+     "b": "pooled (fold DCAT10)",
+     "auroc_full": {
+      "diff": -0.036287919328955476,
+      "ci95": [
+       -0.05590021671028055,
+       -0.016715813323517816
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": 0.0037070666076026715,
+      "ci95": [
+       -0.015796351420891426,
+       0.023155542753912347
+      ],
+      "excludes_zero": false
+     }
+    },
+    {
+     "a": "AMG alone (fold AraDepSu)",
+     "b": "pooled (fold AMG)",
+     "auroc_full": {
+      "diff": -0.02824526570388375,
+      "ci95": [
+       -0.054122432449726365,
+       -0.006103895807308735
+      ],
+      "excludes_zero": true
+     },
+     "auroc_equal_size": {
+      "diff": 0.002706295467024389,
+      "ci95": [
+       -0.020433224991299313,
+       0.02430492991863516
+      ],
+      "excludes_zero": false
+     }
+    }
+   ]
+  }
+ },
+ "_design": {
+  "equal_size_rows": 2454,
+  "draws": 5,
+  "bootstrap": 1000,
+  "note": "exploratory, post-registration"
+ }
+}

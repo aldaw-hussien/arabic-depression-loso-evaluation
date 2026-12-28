@@ -1,0 +1,13 @@
+fold,part,source,n,median_max_cos,p99_max_cos,n_ge_0.95,n_ge_0.90,n_ge_0.85,n_ge_0.80
+AraDepSu,test_unseen_source,AraDepSu,20095,0.815,0.997,3950,5735,7981,10986
+AraDepSu,in_source_reference,AMG,307,0.871,0.998,91,135,180,207
+AraDepSu,in_source_reference,DCAT10,990,0.874,0.998,223,397,567,727
+AraDepSu,extra_test_Alhuri,Alhuri,1044,0.815,0.997,90,158,330,609
+DCAT10,test_unseen_source,DCAT10,9898,0.844,0.997,1603,2852,4701,6591
+DCAT10,in_source_reference,AMG,306,0.864,0.998,89,126,160,197
+DCAT10,in_source_reference,AraDepSu,2011,0.855,0.998,488,768,1031,1327
+DCAT10,extra_test_Alhuri,Alhuri,1044,0.824,0.997,93,167,386,654
+AMG,test_unseen_source,AMG,3067,0.847,0.998,745,1078,1512,1984
+AMG,in_source_reference,AraDepSu,2011,0.868,0.998,564,840,1097,1378
+AMG,in_source_reference,DCAT10,989,0.876,0.997,238,402,595,749
+AMG,extra_test_Alhuri,Alhuri,1044,0.832,0.997,95,194,425,695

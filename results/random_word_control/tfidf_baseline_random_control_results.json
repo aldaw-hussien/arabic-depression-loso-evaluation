@@ -1,0 +1,287 @@
+{
+ "AraDepSu|none": {
+  "C": 1,
+  "macro_f1": 0.7064855671939576,
+  "auroc": 0.8040227225891299
+ },
+ "AraDepSu|all50|listed": {
+  "n_words": 50,
+  "macro_f1": 0.6335435410393939,
+  "auroc": 0.7393735002824872
+ },
+ "AraDepSu|all50|draw1": {
+  "n_words": 50,
+  "macro_f1": 0.7009238143714853,
+  "auroc": 0.7991842773284472
+ },
+ "AraDepSu|all50|draw2": {
+  "n_words": 50,
+  "macro_f1": 0.7003654722426763,
+  "auroc": 0.799772226099994
+ },
+ "AraDepSu|all50|draw3": {
+  "n_words": 50,
+  "macro_f1": 0.7028469005991356,
+  "auroc": 0.8025174237015518
+ },
+ "AraDepSu|all50|draw4": {
+  "n_words": 50,
+  "macro_f1": 0.7017254190643012,
+  "auroc": 0.7991230984973589
+ },
+ "AraDepSu|all50|draw5": {
+  "n_words": 50,
+  "macro_f1": 0.704869874973771,
+  "auroc": 0.802461604678378
+ },
+ "AraDepSu|clinical|listed": {
+  "n_words": 18,
+  "macro_f1": 0.6573088179071155,
+  "auroc": 0.7514904433569802
+ },
+ "AraDepSu|clinical|draw1": {
+  "n_words": 18,
+  "macro_f1": 0.7055880677919444,
+  "auroc": 0.8033971760311585
+ },
+ "AraDepSu|clinical|draw2": {
+  "n_words": 18,
+  "macro_f1": 0.7052883205639914,
+  "auroc": 0.803231823846832
+ },
+ "AraDepSu|clinical|draw3": {
+  "n_words": 18,
+  "macro_f1": 0.7050289524361317,
+  "auroc": 0.8029847029393988
+ },
+ "AraDepSu|clinical|draw4": {
+  "n_words": 18,
+  "macro_f1": 0.7054796213648016,
+  "auroc": 0.8031235515066357
+ },
+ "AraDepSu|clinical|draw5": {
+  "n_words": 18,
+  "macro_f1": 0.704869874973771,
+  "auroc": 0.8032053624329544
+ },
+ "AraDepSu|dialect|listed": {
+  "n_words": 16,
+  "macro_f1": 0.7128879423638116,
+  "auroc": 0.804317332660783
+ },
+ "AraDepSu|dialect|draw1": {
+  "n_words": 16,
+  "macro_f1": 0.7035951160991899,
+  "auroc": 0.7911179827084156
+ },
+ "AraDepSu|dialect|draw2": {
+  "n_words": 16,
+  "macro_f1": 0.7065891398840531,
+  "auroc": 0.8038009974644732
+ },
+ "AraDepSu|dialect|draw3": {
+  "n_words": 16,
+  "macro_f1": 0.7075379077798469,
+  "auroc": 0.803604678673396
+ },
+ "AraDepSu|dialect|draw4": {
+  "n_words": 16,
+  "macro_f1": 0.7020275719842611,
+  "auroc": 0.7994846639647326
+ },
+ "AraDepSu|dialect|draw5": {
+  "n_words": 16,
+  "macro_f1": 0.7067331771801846,
+  "auroc": 0.804385258730378
+ },
+ "DCAT10|none": {
+  "C": 1,
+  "macro_f1": 0.7636517378211157,
+  "auroc": 0.9235909528091284
+ },
+ "DCAT10|all50|listed": {
+  "n_words": 50,
+  "macro_f1": 0.7416640546189105,
+  "auroc": 0.8466069972081768
+ },
+ "DCAT10|all50|draw1": {
+  "n_words": 50,
+  "macro_f1": 0.7650164587903794,
+  "auroc": 0.9237873386803368
+ },
+ "DCAT10|all50|draw2": {
+  "n_words": 50,
+  "macro_f1": 0.761603903980815,
+  "auroc": 0.9236518691750001
+ },
+ "DCAT10|all50|draw3": {
+  "n_words": 50,
+  "macro_f1": 0.7634550994013936,
+  "auroc": 0.9240378633592836
+ },
+ "DCAT10|all50|draw4": {
+  "n_words": 50,
+  "macro_f1": 0.7638422676643128,
+  "auroc": 0.9249536502805317
+ },
+ "DCAT10|all50|draw5": {
+  "n_words": 50,
+  "macro_f1": 0.7622513768301572,
+  "auroc": 0.9234835734242474
+ },
+ "DCAT10|clinical|listed": {
+  "n_words": 6,
+  "macro_f1": 0.6621368629480537,
+  "auroc": 0.8766481561755171
+ },
+ "DCAT10|clinical|draw1": {
+  "n_words": 6,
+  "macro_f1": 0.7627477847742149,
+  "auroc": 0.9231721732080922
+ },
+ "DCAT10|clinical|draw2": {
+  "n_words": 6,
+  "macro_f1": 0.7641135433844285,
+  "auroc": 0.92364158035181
+ },
+ "DCAT10|clinical|draw3": {
+  "n_words": 6,
+  "macro_f1": 0.7645148453006101,
+  "auroc": 0.9239563693470316
+ },
+ "DCAT10|clinical|draw4": {
+  "n_words": 6,
+  "macro_f1": 0.7636517378211157,
+  "auroc": 0.9237409573186542
+ },
+ "DCAT10|clinical|draw5": {
+  "n_words": 6,
+  "macro_f1": 0.7641685051929568,
+  "auroc": 0.9235048451579063
+ },
+ "DCAT10|dialect|listed": {
+  "n_words": 14,
+  "macro_f1": 0.7750139672657537,
+  "auroc": 0.9213840818921734
+ },
+ "DCAT10|dialect|draw1": {
+  "n_words": 14,
+  "macro_f1": 0.7643242503577341,
+  "auroc": 0.9238262892252708
+ },
+ "DCAT10|dialect|draw2": {
+  "n_words": 14,
+  "macro_f1": 0.766530721192219,
+  "auroc": 0.9243445682791417
+ },
+ "DCAT10|dialect|draw3": {
+  "n_words": 14,
+  "macro_f1": 0.7638624808101295,
+  "auroc": 0.9235446939334363
+ },
+ "DCAT10|dialect|draw4": {
+  "n_words": 14,
+  "macro_f1": 0.7631693791149093,
+  "auroc": 0.923294577541124
+ },
+ "DCAT10|dialect|draw5": {
+  "n_words": 14,
+  "macro_f1": 0.7626729169421604,
+  "auroc": 0.9229265479687597
+ },
+ "AMG|none": {
+  "C": 10,
+  "macro_f1": 0.6693876819585355,
+  "auroc": 0.7887655008596047
+ },
+ "AMG|all50|listed": {
+  "n_words": 50,
+  "macro_f1": 0.646015125038,
+  "auroc": 0.8064268166142765
+ },
+ "AMG|all50|draw1": {
+  "n_words": 50,
+  "macro_f1": 0.6663573578430089,
+  "auroc": 0.7869134088157801
+ },
+ "AMG|all50|draw2": {
+  "n_words": 50,
+  "macro_f1": 0.6642460954605167,
+  "auroc": 0.7867824335459456
+ },
+ "AMG|all50|draw3": {
+  "n_words": 50,
+  "macro_f1": 0.6671002862136636,
+  "auroc": 0.7869598223822748
+ },
+ "AMG|all50|draw4": {
+  "n_words": 50,
+  "macro_f1": 0.6675889964422661,
+  "auroc": 0.7905934324167607
+ },
+ "AMG|all50|draw5": {
+  "n_words": 50,
+  "macro_f1": 0.6716585767482721,
+  "auroc": 0.7871874395987833
+ },
+ "AMG|clinical|listed": {
+  "n_words": 16,
+  "macro_f1": 0.6562584483799112,
+  "auroc": 0.796524831893877
+ },
+ "AMG|clinical|draw1": {
+  "n_words": 16,
+  "macro_f1": 0.6660692656427829,
+  "auroc": 0.7874621061840673
+ },
+ "AMG|clinical|draw2": {
+  "n_words": 16,
+  "macro_f1": 0.6646445101426167,
+  "auroc": 0.7877355011647897
+ },
+ "AMG|clinical|draw3": {
+  "n_words": 16,
+  "macro_f1": 0.6649448061922649,
+  "auroc": 0.7875205999938963
+ },
+ "AMG|clinical|draw4": {
+  "n_words": 16,
+  "macro_f1": 0.6682325642846526,
+  "auroc": 0.7892525254066591
+ },
+ "AMG|clinical|draw5": {
+  "n_words": 16,
+  "macro_f1": 0.6663268735312897,
+  "auroc": 0.7875835444196906
+ },
+ "AMG|dialect|listed": {
+  "n_words": 7,
+  "macro_f1": 0.6739835237842147,
+  "auroc": 0.7907854447055472
+ },
+ "AMG|dialect|draw1": {
+  "n_words": 7,
+  "macro_f1": 0.6688098394218172,
+  "auroc": 0.7893027537868383
+ },
+ "AMG|dialect|draw2": {
+  "n_words": 7,
+  "macro_f1": 0.6648197879082437,
+  "auroc": 0.7871734519486069
+ },
+ "AMG|dialect|draw3": {
+  "n_words": 7,
+  "macro_f1": 0.6668510145566828,
+  "auroc": 0.7890757723726106
+ },
+ "AMG|dialect|draw4": {
+  "n_words": 7,
+  "macro_f1": 0.6687419963870433,
+  "auroc": 0.7904382966602578
+ },
+ "AMG|dialect|draw5": {
+  "n_words": 7,
+  "macro_f1": 0.6679225393140351,
+  "auroc": 0.7880534023051647
+ }
+}

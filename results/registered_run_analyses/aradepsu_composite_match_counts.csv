@@ -1,0 +1,7 @@
+encoder,subset,n,positive_share,sensitivity,specificity,auroc
+AraBERT,matched,1088,1.0,0.8107,,
+AraBERT,other,19007,0.3407,0.6542,0.8386,0.8226
+MARBERT,matched,1088,1.0,0.8401,,
+MARBERT,other,19007,0.3407,0.7168,0.8732,0.8698
+CAMeLBERT,matched,1088,1.0,0.8097,,
+CAMeLBERT,other,19007,0.3407,0.6453,0.8541,0.8258

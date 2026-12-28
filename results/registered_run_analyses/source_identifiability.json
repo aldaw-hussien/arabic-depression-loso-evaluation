@@ -1,0 +1,38 @@
+{
+ "label_1": {
+  "n_per_source": {
+   "AraDepSu": 1500,
+   "DCAT10": 1500,
+   "AMG": 651,
+   "Alhuri": 523
+  },
+  "cv_accuracy_mean": 0.8114,
+  "cv_accuracy_folds": [
+   0.7808,
+   0.8551,
+   0.7928,
+   0.8299,
+   0.7986
+  ],
+  "majority_class_accuracy": 0.3594,
+  "chance_4_sources": 0.25
+ },
+ "label_0": {
+  "n_per_source": {
+   "AMG": 1500,
+   "AraDepSu": 1500,
+   "DCAT10": 1500,
+   "Alhuri": 521
+  },
+  "cv_accuracy_mean": 0.858,
+  "cv_accuracy_folds": [
+   0.8706,
+   0.8486,
+   0.8606,
+   0.8665,
+   0.8436
+  ],
+  "majority_class_accuracy": 0.2987,
+  "chance_4_sources": 0.25
+ }
+}

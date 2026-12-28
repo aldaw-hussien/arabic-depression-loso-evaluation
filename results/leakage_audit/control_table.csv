@@ -1,0 +1,16 @@
+fold,perturbation,n,detected_at_0.95,detected_at_0.90,detected_at_0.80,detected_at_0.70
+AraDepSu,exact,500,1.0,1.0,1.0,1.0
+AraDepSu,drop_word,500,0.636,0.822,0.95,0.996
+AraDepSu,swap_adjacent,500,1.0,1.0,1.0,1.0
+AraDepSu,add_words,500,0.998,1.0,1.0,1.0
+AraDepSu,drop_two_words,500,0.45,0.686,0.922,0.99
+DCAT10,exact,500,1.0,1.0,1.0,1.0
+DCAT10,drop_word,500,0.686,0.87,0.972,0.996
+DCAT10,swap_adjacent,500,1.0,1.0,1.0,1.0
+DCAT10,add_words,500,1.0,1.0,1.0,1.0
+DCAT10,drop_two_words,500,0.532,0.738,0.928,0.982
+AMG,exact,500,1.0,1.0,1.0,1.0
+AMG,drop_word,500,0.676,0.842,0.95,0.998
+AMG,swap_adjacent,500,1.0,1.0,1.0,1.0
+AMG,add_words,500,0.996,1.0,1.0,1.0
+AMG,drop_two_words,500,0.502,0.734,0.9,0.988

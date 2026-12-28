@@ -1,0 +1,506 @@
+[
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AraDepSu",
+  "part": "in_source_reference",
+  "n_full": 1297,
+  "n_dropped": 50,
+  "point": -0.0011,
+  "ci95": [
+   -0.0024,
+   0.0007
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AraDepSu",
+  "part": "in_source_reference",
+  "n_full": 1297,
+  "n_dropped": 50,
+  "point": -0.0007,
+  "ci95": [
+   -0.0026,
+   0.0015
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AraDepSu",
+  "part": "in_source_reference",
+  "n_full": 1297,
+  "n_dropped": 50,
+  "point": -0.0017,
+  "ci95": [
+   -0.0024,
+   -0.0012
+  ],
+  "excludes_zero": true,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AraDepSu",
+  "part": "in_source_reference",
+  "n_full": 1297,
+  "n_dropped": 50,
+  "point": 0.001,
+  "ci95": [
+   -0.0016,
+   0.004
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AraDepSu",
+  "part": "test_unseen_source",
+  "n_full": 20095,
+  "n_dropped": 25,
+  "point": -0.0003,
+  "ci95": [
+   -0.0005,
+   -0.0001
+  ],
+  "excludes_zero": true,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AraDepSu",
+  "part": "test_unseen_source",
+  "n_full": 20095,
+  "n_dropped": 25,
+  "point": -0.0002,
+  "ci95": [
+   -0.0005,
+   0.0001
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AraDepSu",
+  "part": "test_unseen_source",
+  "n_full": 20095,
+  "n_dropped": 25,
+  "point": -0.0002,
+  "ci95": [
+   -0.0004,
+   -0.0
+  ],
+  "excludes_zero": true,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AraDepSu",
+  "part": "test_unseen_source",
+  "n_full": 20095,
+  "n_dropped": 25,
+  "point": -0.0002,
+  "ci95": [
+   -0.0004,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AraDepSu",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AraDepSu",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AraDepSu",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AraDepSu",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "DCAT10",
+  "part": "in_source_reference",
+  "n_full": 2317,
+  "n_dropped": 68,
+  "point": 0.0002,
+  "ci95": [
+   -0.0023,
+   0.003
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "DCAT10",
+  "part": "in_source_reference",
+  "n_full": 2317,
+  "n_dropped": 68,
+  "point": -0.0003,
+  "ci95": [
+   -0.0028,
+   0.0026
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "DCAT10",
+  "part": "in_source_reference",
+  "n_full": 2317,
+  "n_dropped": 68,
+  "point": 0.0001,
+  "ci95": [
+   -0.0022,
+   0.0027
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "DCAT10",
+  "part": "in_source_reference",
+  "n_full": 2317,
+  "n_dropped": 68,
+  "point": -0.0,
+  "ci95": [
+   -0.0025,
+   0.0029
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "DCAT10",
+  "part": "test_unseen_source",
+  "n_full": 9898,
+  "n_dropped": 35,
+  "point": -0.0003,
+  "ci95": [
+   -0.0006,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "DCAT10",
+  "part": "test_unseen_source",
+  "n_full": 9898,
+  "n_dropped": 35,
+  "point": -0.0007,
+  "ci95": [
+   -0.0011,
+   -0.0003
+  ],
+  "excludes_zero": true,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "DCAT10",
+  "part": "test_unseen_source",
+  "n_full": 9898,
+  "n_dropped": 35,
+  "point": -0.0002,
+  "ci95": [
+   -0.0004,
+   0.0001
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "DCAT10",
+  "part": "test_unseen_source",
+  "n_full": 9898,
+  "n_dropped": 35,
+  "point": -0.0002,
+  "ci95": [
+   -0.0005,
+   0.0001
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "DCAT10",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "DCAT10",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "DCAT10",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "DCAT10",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AMG",
+  "part": "in_source_reference",
+  "n_full": 3000,
+  "n_dropped": 111,
+  "point": -0.0006,
+  "ci95": [
+   -0.0022,
+   0.0012
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AMG",
+  "part": "in_source_reference",
+  "n_full": 3000,
+  "n_dropped": 111,
+  "point": -0.0011,
+  "ci95": [
+   -0.0027,
+   0.0007
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AMG",
+  "part": "in_source_reference",
+  "n_full": 3000,
+  "n_dropped": 111,
+  "point": -0.0011,
+  "ci95": [
+   -0.0025,
+   0.0005
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AMG",
+  "part": "in_source_reference",
+  "n_full": 3000,
+  "n_dropped": 111,
+  "point": -0.0005,
+  "ci95": [
+   -0.0022,
+   0.0014
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AMG",
+  "part": "test_unseen_source",
+  "n_full": 3067,
+  "n_dropped": 12,
+  "point": 0.0005,
+  "ci95": [
+   -0.0005,
+   0.0017
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AMG",
+  "part": "test_unseen_source",
+  "n_full": 3067,
+  "n_dropped": 12,
+  "point": 0.0001,
+  "ci95": [
+   -0.0009,
+   0.0012
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AMG",
+  "part": "test_unseen_source",
+  "n_full": 3067,
+  "n_dropped": 12,
+  "point": 0.0002,
+  "ci95": [
+   -0.0007,
+   0.0012
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AMG",
+  "part": "test_unseen_source",
+  "n_full": 3067,
+  "n_dropped": 12,
+  "point": 0.0005,
+  "ci95": [
+   -0.0006,
+   0.0016
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "fold": "AMG",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "TFIDF_LR",
+  "fold": "AMG",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "UBC-NLP/MARBERT",
+  "fold": "AMG",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ },
+ {
+  "model": "aubmindlab/bert-base-arabertv02",
+  "fold": "AMG",
+  "part": "extra_test_Alhuri",
+  "n_full": 1044,
+  "n_dropped": 0,
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "excludes_zero": false,
+  "within_pm_0.01": true
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "AraDepSu": {
+  "n_texts": 20095,
+  "clinical": {
+   "listed_words": 18,
+   "matched_occurrences": 613,
+   "removed_occurrences": 586,
+   "residual_occurrences": 27,
+   "residual_share": 0.044,
+   "texts_with_match": 547,
+   "texts_with_residual": 16,
+   "text_level_residual_share": 0.0293
+  },
+  "feeling_symptom": {
+   "listed_words": 16,
+   "matched_occurrences": 1170,
+   "removed_occurrences": 1108,
+   "residual_occurrences": 62,
+   "residual_share": 0.053,
+   "texts_with_match": 996,
+   "texts_with_residual": 58,
+   "text_level_residual_share": 0.0582
+  },
+  "dialect_function": {
+   "listed_words": 16,
+   "matched_occurrences": 2418,
+   "removed_occurrences": 2037,
+   "residual_occurrences": 381,
+   "residual_share": 0.1576,
+   "texts_with_match": 1974,
+   "texts_with_residual": 355,
+   "text_level_residual_share": 0.1798
+  },
+  "all_listed": {
+   "listed_words": 50,
+   "matched_occurrences": 4201,
+   "removed_occurrences": 3731,
+   "residual_occurrences": 470,
+   "residual_share": 0.1119,
+   "texts_with_match": 3211,
+   "texts_with_residual": 425,
+   "text_level_residual_share": 0.1324
+  }
+ },
+ "DCAT10": {
+  "n_texts": 9898,
+  "clinical": {
+   "listed_words": 6,
+   "matched_occurrences": 1848,
+   "removed_occurrences": 1669,
+   "residual_occurrences": 179,
+   "residual_share": 0.0969,
+   "texts_with_match": 1778,
+   "texts_with_residual": 172,
+   "text_level_residual_share": 0.0967
+  },
+  "feeling_symptom": {
+   "listed_words": 30,
+   "matched_occurrences": 1564,
+   "removed_occurrences": 1468,
+   "residual_occurrences": 96,
+   "residual_share": 0.0614,
+   "texts_with_match": 1341,
+   "texts_with_residual": 95,
+   "text_level_residual_share": 0.0708
+  },
+  "dialect_function": {
+   "listed_words": 14,
+   "matched_occurrences": 518,
+   "removed_occurrences": 512,
+   "residual_occurrences": 6,
+   "residual_share": 0.0116,
+   "texts_with_match": 470,
+   "texts_with_residual": 6,
+   "text_level_residual_share": 0.0128
+  },
+  "all_listed": {
+   "listed_words": 50,
+   "matched_occurrences": 3930,
+   "removed_occurrences": 3649,
+   "residual_occurrences": 281,
+   "residual_share": 0.0715,
+   "texts_with_match": 3180,
+   "texts_with_residual": 271,
+   "text_level_residual_share": 0.0852
+  }
+ },
+ "AMG": {
+  "n_texts": 3067,
+  "clinical": {
+   "listed_words": 16,
+   "matched_occurrences": 190,
+   "removed_occurrences": 187,
+   "residual_occurrences": 3,
+   "residual_share": 0.0158,
+   "texts_with_match": 181,
+   "texts_with_residual": 3,
+   "text_level_residual_share": 0.0166
+  },
+  "feeling_symptom": {
+   "listed_words": 27,
+   "matched_occurrences": 562,
+   "removed_occurrences": 547,
+   "residual_occurrences": 15,
+   "residual_share": 0.0267,
+   "texts_with_match": 497,
+   "texts_with_residual": 15,
+   "text_level_residual_share": 0.0302
+  },
+  "dialect_function": {
+   "listed_words": 7,
+   "matched_occurrences": 118,
+   "removed_occurrences": 117,
+   "residual_occurrences": 1,
+   "residual_share": 0.0085,
+   "texts_with_match": 113,
+   "texts_with_residual": 1,
+   "text_level_residual_share": 0.0088
+  },
+  "all_listed": {
+   "listed_words": 50,
+   "matched_occurrences": 870,
+   "removed_occurrences": 851,
+   "residual_occurrences": 19,
+   "residual_share": 0.0218,
+   "texts_with_match": 741,
+   "texts_with_residual": 19,
+   "text_level_residual_share": 0.0256
+  }
+ }
+}

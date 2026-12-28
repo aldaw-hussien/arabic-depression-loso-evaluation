@@ -1,0 +1,68 @@
+{
+ "AraDepSu": {
+  "train": {
+   "n": 10372,
+   "pos": 4482
+  },
+  "validation": {
+   "n": 1296,
+   "pos": 560
+  },
+  "in_source_reference": {
+   "n": 1297,
+   "pos": 560
+  },
+  "test_unseen_source": {
+   "n": 20095,
+   "pos": 7563
+  },
+  "extra_test_Alhuri": {
+   "n": 1044,
+   "pos": 523
+  }
+ },
+ "DCAT10": {
+  "train": {
+   "n": 18529,
+   "pos": 6571
+  },
+  "validation": {
+   "n": 2316,
+   "pos": 821
+  },
+  "in_source_reference": {
+   "n": 2317,
+   "pos": 822
+  },
+  "test_unseen_source": {
+   "n": 9898,
+   "pos": 4951
+  },
+  "extra_test_Alhuri": {
+   "n": 1044,
+   "pos": 523
+  }
+ },
+ "AMG": {
+  "train": {
+   "n": 23994,
+   "pos": 10011
+  },
+  "validation": {
+   "n": 2999,
+   "pos": 1251
+  },
+  "in_source_reference": {
+   "n": 3000,
+   "pos": 1252
+  },
+  "test_unseen_source": {
+   "n": 3067,
+   "pos": 651
+  },
+  "extra_test_Alhuri": {
+   "n": 1044,
+   "pos": 523
+  }
+ }
+}

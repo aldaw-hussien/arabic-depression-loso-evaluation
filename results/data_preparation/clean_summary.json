@@ -1,0 +1,102 @@
+{
+ "rows_in": {
+  "AraDepSu": 20193,
+  "DCAT10": 10000,
+  "AMG": 3083,
+  "Alhuri": 1058
+ },
+ "near_dup_cross_source_texts_loose_rule": 19,
+ "near_dup_within_source_loose_rule": {
+  "AMG": 49,
+  "Alhuri": 1,
+  "AraDepSu": 495,
+  "DCAT10": 277
+ },
+ "removed_by_reason": {
+  "AMG": {
+   "R1 repeated text in one file": 2,
+   "R2 same text, different labels in one file": 7,
+   "R3 text present in more than one source": 7
+  },
+  "Alhuri": {
+   "R1 repeated text in one file": 8,
+   "R2 same text, different labels in one file": 4,
+   "R3 text present in more than one source": 2
+  },
+  "AraDepSu": {
+   "R1 repeated text in one file": 51,
+   "R2 same text, different labels in one file": 31,
+   "R3 text present in more than one source": 16
+  },
+  "DCAT10": {
+   "R1 repeated text in one file": 90,
+   "R2 same text, different labels in one file": 0,
+   "R3 text present in more than one source": 12
+  }
+ },
+ "kept": {
+  "AraDepSu": 20095,
+  "DCAT10": 9898,
+  "AMG": 3067,
+  "Alhuri": 1044
+ },
+ "kept_label_A": {
+  "AMG": {
+   "0": 2416,
+   "1": 651
+  },
+  "Alhuri": {
+   "1": 523,
+   "0": 521
+  },
+  "AraDepSu": {
+   "0": 12532,
+   "1": 7563
+  },
+  "DCAT10": {
+   "1": 4951,
+   "0": 4947
+  }
+ },
+ "kept_label_B": {
+  "AMG": {
+   "0.0": 2416,
+   "1.0": 651
+  },
+  "Alhuri": {
+   "1.0": 523,
+   "0.0": 521
+  },
+  "AraDepSu": {
+   "0.0": 12532,
+   "1.0": 5421
+  },
+  "DCAT10": {
+   "1.0": 4951,
+   "0.0": 4947
+  }
+ },
+ "reconciliation": {
+  "AraDepSu": {
+   "in": 20193,
+   "kept": 20095,
+   "removed": 98
+  },
+  "DCAT10": {
+   "in": 10000,
+   "kept": 9898,
+   "removed": 102
+  },
+  "AMG": {
+   "in": 3083,
+   "kept": 3067,
+   "removed": 16
+  },
+  "Alhuri": {
+   "in": 1058,
+   "kept": 1044,
+   "removed": 14
+  }
+ },
+ "texts_total_kept": 34104
+}

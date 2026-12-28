@@ -1,0 +1,231 @@
+source,row_id,reason
+AraDepSu,train:276,"R2 same text, different labels in one file"
+AraDepSu,train:781,"R2 same text, different labels in one file"
+AraDepSu,train:2307,"R2 same text, different labels in one file"
+AraDepSu,train:2592,"R2 same text, different labels in one file"
+AraDepSu,train:3429,"R2 same text, different labels in one file"
+AraDepSu,train:3547,"R2 same text, different labels in one file"
+AraDepSu,train:3636,"R2 same text, different labels in one file"
+AraDepSu,train:4223,"R2 same text, different labels in one file"
+AraDepSu,train:4438,"R2 same text, different labels in one file"
+AraDepSu,train:4862,"R2 same text, different labels in one file"
+AraDepSu,train:6738,"R2 same text, different labels in one file"
+AraDepSu,train:6978,"R2 same text, different labels in one file"
+AraDepSu,train:7219,"R2 same text, different labels in one file"
+AraDepSu,train:7722,"R2 same text, different labels in one file"
+AraDepSu,train:7998,"R2 same text, different labels in one file"
+AraDepSu,train:9535,"R2 same text, different labels in one file"
+AraDepSu,train:10823,"R2 same text, different labels in one file"
+AraDepSu,train:11814,"R2 same text, different labels in one file"
+AraDepSu,train:12003,"R2 same text, different labels in one file"
+AraDepSu,train:12912,"R2 same text, different labels in one file"
+AraDepSu,train:14453,"R2 same text, different labels in one file"
+AraDepSu,train:14473,"R2 same text, different labels in one file"
+AraDepSu,train:14858,"R2 same text, different labels in one file"
+AraDepSu,test:1463,"R2 same text, different labels in one file"
+AraDepSu,test:1574,"R2 same text, different labels in one file"
+AraDepSu,test:2051,"R2 same text, different labels in one file"
+AraDepSu,test:2306,"R2 same text, different labels in one file"
+AraDepSu,test:2364,"R2 same text, different labels in one file"
+AraDepSu,test:3030,"R2 same text, different labels in one file"
+AraDepSu,test:3603,"R2 same text, different labels in one file"
+AraDepSu,test:4056,"R2 same text, different labels in one file"
+AMG,324,"R2 same text, different labels in one file"
+AMG,905,"R2 same text, different labels in one file"
+AMG,1285,"R2 same text, different labels in one file"
+AMG,1296,"R2 same text, different labels in one file"
+AMG,2444,"R2 same text, different labels in one file"
+AMG,2934,"R2 same text, different labels in one file"
+AMG,2974,"R2 same text, different labels in one file"
+Alhuri,224,"R2 same text, different labels in one file"
+Alhuri,242,"R2 same text, different labels in one file"
+Alhuri,504,"R2 same text, different labels in one file"
+Alhuri,567,"R2 same text, different labels in one file"
+AraDepSu,train:1863,R1 repeated text in one file
+AraDepSu,train:3135,R1 repeated text in one file
+AraDepSu,train:3717,R1 repeated text in one file
+AraDepSu,train:3840,R1 repeated text in one file
+AraDepSu,train:4508,R1 repeated text in one file
+AraDepSu,train:5547,R1 repeated text in one file
+AraDepSu,train:5685,R1 repeated text in one file
+AraDepSu,train:6354,R1 repeated text in one file
+AraDepSu,train:7248,R1 repeated text in one file
+AraDepSu,train:7554,R1 repeated text in one file
+AraDepSu,train:9025,R1 repeated text in one file
+AraDepSu,train:9616,R1 repeated text in one file
+AraDepSu,train:9974,R1 repeated text in one file
+AraDepSu,train:11137,R1 repeated text in one file
+AraDepSu,train:11650,R1 repeated text in one file
+AraDepSu,train:11687,R1 repeated text in one file
+AraDepSu,train:11786,R1 repeated text in one file
+AraDepSu,train:11963,R1 repeated text in one file
+AraDepSu,train:12011,R1 repeated text in one file
+AraDepSu,train:12096,R1 repeated text in one file
+AraDepSu,train:12151,R1 repeated text in one file
+AraDepSu,train:12365,R1 repeated text in one file
+AraDepSu,train:12936,R1 repeated text in one file
+AraDepSu,train:13294,R1 repeated text in one file
+AraDepSu,train:13333,R1 repeated text in one file
+AraDepSu,train:13921,R1 repeated text in one file
+AraDepSu,train:13989,R1 repeated text in one file
+AraDepSu,train:14351,R1 repeated text in one file
+AraDepSu,train:15042,R1 repeated text in one file
+AraDepSu,train:15105,R1 repeated text in one file
+AraDepSu,test:384,R1 repeated text in one file
+AraDepSu,test:480,R1 repeated text in one file
+AraDepSu,test:528,R1 repeated text in one file
+AraDepSu,test:700,R1 repeated text in one file
+AraDepSu,test:702,R1 repeated text in one file
+AraDepSu,test:1175,R1 repeated text in one file
+AraDepSu,test:1494,R1 repeated text in one file
+AraDepSu,test:2385,R1 repeated text in one file
+AraDepSu,test:2387,R1 repeated text in one file
+AraDepSu,test:2607,R1 repeated text in one file
+AraDepSu,test:2614,R1 repeated text in one file
+AraDepSu,test:2886,R1 repeated text in one file
+AraDepSu,test:2985,R1 repeated text in one file
+AraDepSu,test:3340,R1 repeated text in one file
+AraDepSu,test:3755,R1 repeated text in one file
+AraDepSu,test:3775,R1 repeated text in one file
+AraDepSu,test:3813,R1 repeated text in one file
+AraDepSu,test:3864,R1 repeated text in one file
+AraDepSu,test:4123,R1 repeated text in one file
+AraDepSu,test:4388,R1 repeated text in one file
+AraDepSu,test:4659,R1 repeated text in one file
+DCAT10,145,R1 repeated text in one file
+DCAT10,492,R1 repeated text in one file
+DCAT10,908,R1 repeated text in one file
+DCAT10,985,R1 repeated text in one file
+DCAT10,1210,R1 repeated text in one file
+DCAT10,1570,R1 repeated text in one file
+DCAT10,1804,R1 repeated text in one file
+DCAT10,1885,R1 repeated text in one file
+DCAT10,1963,R1 repeated text in one file
+DCAT10,2015,R1 repeated text in one file
+DCAT10,2223,R1 repeated text in one file
+DCAT10,2226,R1 repeated text in one file
+DCAT10,2265,R1 repeated text in one file
+DCAT10,2308,R1 repeated text in one file
+DCAT10,2518,R1 repeated text in one file
+DCAT10,2598,R1 repeated text in one file
+DCAT10,2623,R1 repeated text in one file
+DCAT10,2671,R1 repeated text in one file
+DCAT10,2897,R1 repeated text in one file
+DCAT10,2946,R1 repeated text in one file
+DCAT10,2967,R1 repeated text in one file
+DCAT10,3130,R1 repeated text in one file
+DCAT10,3191,R1 repeated text in one file
+DCAT10,3293,R1 repeated text in one file
+DCAT10,3346,R1 repeated text in one file
+DCAT10,3373,R1 repeated text in one file
+DCAT10,3402,R1 repeated text in one file
+DCAT10,3416,R1 repeated text in one file
+DCAT10,3421,R1 repeated text in one file
+DCAT10,3427,R1 repeated text in one file
+DCAT10,3473,R1 repeated text in one file
+DCAT10,3477,R1 repeated text in one file
+DCAT10,3513,R1 repeated text in one file
+DCAT10,3514,R1 repeated text in one file
+DCAT10,3680,R1 repeated text in one file
+DCAT10,3792,R1 repeated text in one file
+DCAT10,3948,R1 repeated text in one file
+DCAT10,4004,R1 repeated text in one file
+DCAT10,4168,R1 repeated text in one file
+DCAT10,4200,R1 repeated text in one file
+DCAT10,4289,R1 repeated text in one file
+DCAT10,4326,R1 repeated text in one file
+DCAT10,5052,R1 repeated text in one file
+DCAT10,5295,R1 repeated text in one file
+DCAT10,5297,R1 repeated text in one file
+DCAT10,5364,R1 repeated text in one file
+DCAT10,5453,R1 repeated text in one file
+DCAT10,5454,R1 repeated text in one file
+DCAT10,5463,R1 repeated text in one file
+DCAT10,5478,R1 repeated text in one file
+DCAT10,5573,R1 repeated text in one file
+DCAT10,5728,R1 repeated text in one file
+DCAT10,5765,R1 repeated text in one file
+DCAT10,5769,R1 repeated text in one file
+DCAT10,5790,R1 repeated text in one file
+DCAT10,5828,R1 repeated text in one file
+DCAT10,5844,R1 repeated text in one file
+DCAT10,5852,R1 repeated text in one file
+DCAT10,5876,R1 repeated text in one file
+DCAT10,5888,R1 repeated text in one file
+DCAT10,5896,R1 repeated text in one file
+DCAT10,5904,R1 repeated text in one file
+DCAT10,5978,R1 repeated text in one file
+DCAT10,6008,R1 repeated text in one file
+DCAT10,6755,R1 repeated text in one file
+DCAT10,6849,R1 repeated text in one file
+DCAT10,6908,R1 repeated text in one file
+DCAT10,6999,R1 repeated text in one file
+DCAT10,7038,R1 repeated text in one file
+DCAT10,7084,R1 repeated text in one file
+DCAT10,7103,R1 repeated text in one file
+DCAT10,7105,R1 repeated text in one file
+DCAT10,7122,R1 repeated text in one file
+DCAT10,7186,R1 repeated text in one file
+DCAT10,7319,R1 repeated text in one file
+DCAT10,7322,R1 repeated text in one file
+DCAT10,7435,R1 repeated text in one file
+DCAT10,7505,R1 repeated text in one file
+DCAT10,7512,R1 repeated text in one file
+DCAT10,7676,R1 repeated text in one file
+DCAT10,7687,R1 repeated text in one file
+DCAT10,7834,R1 repeated text in one file
+DCAT10,8185,R1 repeated text in one file
+DCAT10,8211,R1 repeated text in one file
+DCAT10,8448,R1 repeated text in one file
+DCAT10,8596,R1 repeated text in one file
+DCAT10,8618,R1 repeated text in one file
+DCAT10,8651,R1 repeated text in one file
+DCAT10,8796,R1 repeated text in one file
+DCAT10,9929,R1 repeated text in one file
+AMG,912,R1 repeated text in one file
+AMG,1375,R1 repeated text in one file
+Alhuri,115,R1 repeated text in one file
+Alhuri,418,R1 repeated text in one file
+Alhuri,429,R1 repeated text in one file
+Alhuri,578,R1 repeated text in one file
+Alhuri,705,R1 repeated text in one file
+Alhuri,926,R1 repeated text in one file
+Alhuri,974,R1 repeated text in one file
+Alhuri,983,R1 repeated text in one file
+AraDepSu,train:1486,R3 text present in more than one source
+AraDepSu,train:1929,R3 text present in more than one source
+AraDepSu,train:9100,R3 text present in more than one source
+AraDepSu,train:9847,R3 text present in more than one source
+AraDepSu,train:10292,R3 text present in more than one source
+AraDepSu,train:13214,R3 text present in more than one source
+AraDepSu,train:13744,R3 text present in more than one source
+AraDepSu,train:13752,R3 text present in more than one source
+AraDepSu,train:14196,R3 text present in more than one source
+AraDepSu,train:14930,R3 text present in more than one source
+AraDepSu,test:27,R3 text present in more than one source
+AraDepSu,test:781,R3 text present in more than one source
+AraDepSu,test:2176,R3 text present in more than one source
+AraDepSu,test:2526,R3 text present in more than one source
+AraDepSu,test:4052,R3 text present in more than one source
+AraDepSu,test:4451,R3 text present in more than one source
+DCAT10,14,R3 text present in more than one source
+DCAT10,274,R3 text present in more than one source
+DCAT10,997,R3 text present in more than one source
+DCAT10,1192,R3 text present in more than one source
+DCAT10,3740,R3 text present in more than one source
+DCAT10,4141,R3 text present in more than one source
+DCAT10,4574,R3 text present in more than one source
+DCAT10,5002,R3 text present in more than one source
+DCAT10,6275,R3 text present in more than one source
+DCAT10,6827,R3 text present in more than one source
+DCAT10,8615,R3 text present in more than one source
+DCAT10,8700,R3 text present in more than one source
+AMG,76,R3 text present in more than one source
+AMG,132,R3 text present in more than one source
+AMG,141,R3 text present in more than one source
+AMG,225,R3 text present in more than one source
+AMG,228,R3 text present in more than one source
+AMG,237,R3 text present in more than one source
+AMG,1371,R3 text present in more than one source
+Alhuri,358,R3 text present in more than one source
+Alhuri,595,R3 text present in more than one source

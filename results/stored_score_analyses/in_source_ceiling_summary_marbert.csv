@@ -1,0 +1,4 @@
+source,fold_training,texts,ceiling_seed1_f1,ceiling_seed1_auroc,ceiling_mean_f1,ceiling_sd_f1,ceiling_min_f1,ceiling_max_f1,ceiling_mean_auroc,seen_registered_seed1_f1,unseen_registered_seed1_f1
+AraDepSu,DCAT10,2011,0.912,0.974,0.916,0.003,0.912,0.919,0.975,0.909,0.78
+DCAT10,AMG,989,0.99,1.0,0.99,0.003,0.984,0.992,1.0,0.979,0.889
+AMG,AraDepSu,307,0.836,0.921,0.817,0.016,0.792,0.836,0.921,0.796,0.712

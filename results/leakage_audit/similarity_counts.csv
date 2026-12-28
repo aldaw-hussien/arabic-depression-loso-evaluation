@@ -1,0 +1,13 @@
+fold,part,source,n,n_len_ge20,n_ge_0.95,n_ge_0.95_len_ge20,n_ge_0.90,n_ge_0.90_len_ge20,n_ge_0.80,n_ge_0.80_len_ge20,n_ge_0.70,n_ge_0.70_len_ge20
+AraDepSu,test_unseen_source,AraDepSu,20095,17885,39,15,65,31,184,70,425,155
+AraDepSu,in_source_reference,AMG,307,287,13,9,16,11,21,16,31,21
+AraDepSu,in_source_reference,DCAT10,990,845,48,17,59,26,87,43,122,61
+AraDepSu,extra_test_Alhuri,Alhuri,1044,940,1,1,2,2,10,5,19,11
+DCAT10,test_unseen_source,DCAT10,9898,8361,52,15,80,25,162,61,381,154
+DCAT10,in_source_reference,AMG,306,287,12,10,14,11,19,13,27,18
+DCAT10,in_source_reference,AraDepSu,2011,1794,82,56,104,72,172,119,246,171
+DCAT10,extra_test_Alhuri,Alhuri,1044,940,0,0,0,0,6,3,19,9
+AMG,test_unseen_source,AMG,3067,2878,18,8,26,15,41,23,70,38
+AMG,in_source_reference,AraDepSu,2011,1801,92,59,131,79,191,116,268,173
+AMG,in_source_reference,DCAT10,989,842,53,25,64,34,102,58,143,82
+AMG,extra_test_Alhuri,Alhuri,1044,940,2,1,4,3,14,6,29,15

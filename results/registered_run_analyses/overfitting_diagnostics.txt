@@ -1,0 +1,17 @@
+runs 45
+hparams {'lr': 2e-05, 'bs': 32, 'max_len': 128, 'epochs': 3, 'fp16': True}
+best epoch counts Counter({3: 30, 2: 15})
+epoch logs length Counter({3: 45})
+val - ref: mean -0.0020  min -0.0119 max 0.0111  abs-mean 0.0053
+ref - unseen: mean 0.1355 min -0.0193 max 0.2360
+val ep3-ep2 mean 0.0014 min -0.0068 max 0.0124 ; ep3 lower than ep2 in 14 runs
+val ep2-ep1 mean 0.0097
+('MARBERT', 'AMG') val 0.938 ref 0.929 unseen 0.705 best epochs [2, 3, 3, 3, 3]
+('MARBERT', 'AraDepSu') val 0.947 ref 0.953 unseen 0.796 best epochs [2, 3, 3, 3, 3]
+('MARBERT', 'DCAT10') val 0.889 ref 0.894 unseen 0.886 best epochs [2, 2, 2, 3, 3]
+('bert-base-arabertv02', 'AMG') val 0.921 ref 0.919 unseen 0.700 best epochs [3, 3, 3, 3, 3]
+('bert-base-arabertv02', 'AraDepSu') val 0.932 ref 0.936 unseen 0.751 best epochs [2, 3, 3, 3, 3]
+('bert-base-arabertv02', 'DCAT10') val 0.879 ref 0.880 unseen 0.882 best epochs [2, 2, 2, 2, 3]
+('bert-base-arabic-camelbert-mix', 'AMG') val 0.924 ref 0.923 unseen 0.714 best epochs [3, 3, 3, 3, 3]
+('bert-base-arabic-camelbert-mix', 'AraDepSu') val 0.939 ref 0.945 unseen 0.756 best epochs [2, 2, 3, 3, 3]
+('bert-base-arabic-camelbert-mix', 'DCAT10') val 0.881 ref 0.888 unseen 0.856 best epochs [2, 2, 2, 3, 3]

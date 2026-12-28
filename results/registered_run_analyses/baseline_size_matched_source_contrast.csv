@@ -1,0 +1,10 @@
+source,training,n_train,test_rows,macro_f1,auroc,f1_lo,f1_hi,auc_lo,auc_hi
+AraDepSu,trained on the source itself,2454,4022,0.8628,0.9386,,,,
+AraDepSu,trained on the partner source,2454,4022,0.643,0.7685,,,,
+AraDepSu,difference (itself minus partner),2454,4022,0.2198,0.1701,0.2027,0.2351,0.1562,0.1844
+DCAT10,trained on the source itself,2454,1979,0.9752,0.9967,,,,
+DCAT10,trained on the partner source,2454,1979,0.6108,0.8574,,,,
+DCAT10,difference (itself minus partner),2454,1979,0.3644,0.1393,0.345,0.3845,0.1245,0.1536
+AMG,trained on the source itself,2454,613,0.7436,0.8614,,,,
+AMG,trained on the partner source,2454,613,0.6036,0.7013,,,,
+AMG,difference (itself minus partner),2454,613,0.14,0.1601,0.0931,0.1851,0.1135,0.2071

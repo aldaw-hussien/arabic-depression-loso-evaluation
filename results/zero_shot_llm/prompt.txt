@@ -1,0 +1,6 @@
+You are given one short Arabic social-media post. This is a text-classification task about the wording of the post only; it is not a diagnosis of any person.
+Decide whether the post expresses depression (for example persistent sadness, hopelessness, worthlessness, loss of interest, exhaustion, or thoughts of death or suicide) as written by the author about themselves.
+Answer with a single digit and nothing else: 1 if the post expresses depression, 0 if it does not.
+
+Post:
+{text}

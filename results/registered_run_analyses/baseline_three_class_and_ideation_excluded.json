@@ -1,0 +1,131 @@
+{
+ "labelB": {
+  "AraDepSu": {
+   "C": 1,
+   "test_unseen_source": {
+    "n": 17953,
+    "f1_ci": [
+     0.6955,
+     0.688,
+     0.7033
+    ]
+   },
+   "extra_test_Alhuri": {
+    "n": 1044,
+    "f1_ci": [
+     0.7681,
+     0.7452,
+     0.7928
+    ]
+   }
+  },
+  "DCAT10": {
+   "C": 1,
+   "test_unseen_source": {
+    "n": 9898,
+    "f1_ci": [
+     0.7543,
+     0.7455,
+     0.7631
+    ]
+   },
+   "extra_test_Alhuri": {
+    "n": 1044,
+    "f1_ci": [
+     0.7381,
+     0.7116,
+     0.7658
+    ]
+   }
+  },
+  "AMG": {
+   "C": 1,
+   "test_unseen_source": {
+    "n": 3067,
+    "f1_ci": [
+     0.6743,
+     0.6554,
+     0.6941
+    ]
+   },
+   "extra_test_Alhuri": {
+    "n": 1044,
+    "f1_ci": [
+     0.7662,
+     0.7387,
+     0.7914
+    ]
+   }
+  }
+ },
+ "threeclass": {
+  "DCAT10": {
+   "three_class": {
+    "C": 10,
+    "n": 2011,
+    "f1_ci": [
+     0.8461,
+     0.8267,
+     0.8654
+    ],
+    "per_class": {
+     "Depression Mood": 0.823,
+     "Depression With Suicidal Ideation": 0.797,
+     "Non-depression": 0.918
+    }
+   },
+   "two_class": {
+    "C": 1,
+    "n": 2011,
+    "f1_ci": [
+     0.8933,
+     0.8796,
+     0.9075
+    ]
+   },
+   "two_class_SI_set_aside": {
+    "C": 10,
+    "n": 1801,
+    "f1_ci": [
+     0.8936,
+     0.8789,
+     0.9083
+    ]
+   }
+  },
+  "AMG": {
+   "three_class": {
+    "C": 1,
+    "n": 2011,
+    "f1_ci": [
+     0.8512,
+     0.8338,
+     0.8688
+    ],
+    "per_class": {
+     "Depression Mood": 0.83,
+     "Depression With Suicidal Ideation": 0.817,
+     "Non-depression": 0.906
+    }
+   },
+   "two_class": {
+    "C": 1,
+    "n": 2011,
+    "f1_ci": [
+     0.8865,
+     0.8725,
+     0.9011
+    ]
+   },
+   "two_class_SI_set_aside": {
+    "C": 10,
+    "n": 1773,
+    "f1_ci": [
+     0.8885,
+     0.8725,
+     0.9032
+    ]
+   }
+  }
+ }
+}

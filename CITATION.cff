@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Code and results for: Out-of-Source Generalisation of Arabic Depression Text Classifiers: A Leave-One-Source-Out Evaluation"
+type: software
+authors:
+  - family-names: "Hussien"
+    given-names: "Aldaw"
+    orcid: "https://orcid.org/0009-0000-0512-2814"
+    email: "aldaw@uomustansiriyah.edu.iq"
+    affiliation: "Department of Computer Science, College of Science, Mustansiriyah University, Baghdad, Iraq"
+  - family-names: "Alkindy"
+    given-names: "Bassam"
+    affiliation: "Department of Computer Science, College of Science, Mustansiriyah University, Baghdad, Iraq"
+abstract: "Scripts, aggregate results, per-text predictions keyed by a sequential row index, split lists, a removal log and cue-word lists for a leave-one-source-out evaluation of Arabic depression text classifiers. No text of any source is included."
+license: MIT
+repository-code: "https://github.com/aldaw-hussien/arabic-depression-loso-evaluation"
+keywords:
+  - Arabic
+  - depression detection
+  - text classification
+  - out-of-source generalisation
+  - leave-one-source-out
+  - transformers
+references:
+  - type: article
+    title: "Out-of-Source Generalisation of Arabic Depression Text Classifiers: A Leave-One-Source-Out Evaluation"
+    authors:
+      - family-names: "Hussien"
+        given-names: "Aldaw"
+      - family-names: "Alkindy"
+        given-names: "Bassam"
+    notes: "Submitted to the Jordanian Journal of Computers and Information Technology. Study registration: https://osf.io/fx564"
